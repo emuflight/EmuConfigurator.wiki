@@ -8,3 +8,6 @@ Visit the the [EmuFlight Wiki](https://github.com/emuflight/EmuFlight/wiki) for 
 * Depending on your OSX, you may be required to Un-Quarantine the Configurator download or installed App. 
 `xattr -d com.apple.quarantine emuflight-configurator*.dmg`,  or
 `sudo xattr -dr com.apple.quarantine /Applications/EmuFlight\ Configurator.app`
+
+## Linux:
+* Please follow this [setup guide](https://github.com/emuflight/EmuConfigurator/wiki/Linux-Serial-&-USB) for granting Serial port and USB access.
