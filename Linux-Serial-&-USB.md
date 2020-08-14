@@ -9,7 +9,7 @@ Copy/paste this content and save it:  (See STM list here: https://devicehunt.com
 SUBSYSTEM=="usb", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="****", GROUP="users", MODE="0664"
 SUBSYSTEM=="tty", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="****", GROUP="users", MODE="0664"
 ```
-(another variation of the above udev rule is with `GROUP="plugdev"`, but you must add yourself to plugdev group with `sudo usermod -a -G plugdev $USER`.)
+(Another variation of the above udev rule is with `GROUP="plugdev"`, but you must add yourself to plugdev group with `sudo usermod -a -G plugdev $USER`.)
 
 
 Then reload the rules:
