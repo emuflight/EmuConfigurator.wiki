@@ -9,6 +9,8 @@ Copy/paste this content and save it:  (See STM list here: https://devicehunt.com
 SUBSYSTEM=="usb", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="****", GROUP="users", MODE="0664"
 SUBSYSTEM=="tty", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="****", GROUP="users", MODE="0664"
 ```
+(another variation of the above udev rule is with `GROUP="plugdev"`, but you must add yourself to plugdev group with `sudo usermod -a -G plugdev $USER`.)
+
 
 Then reload the rules:
 ```
@@ -19,4 +21,4 @@ Add yourself to the dialout group for tty/serial permissions: (Fixes `Failed to 
 ```
 sudo usermod -a -G dialout $USER
 ```
-You **_must_** now logout/login to update user access rights.  Afterward, you may run EmuConfigurator which should properly connect to flight controllers.
+Required: You **_must_** logout/login to update user access rights.  Afterward, you may run EmuConfigurator which should properly connect to flight controllers.
