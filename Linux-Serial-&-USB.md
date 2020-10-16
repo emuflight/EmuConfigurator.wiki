@@ -1,10 +1,11 @@
 ## Linux Serial/USB device access
 ### Debian/Ubuntu:
 
-Edit/create `udev` rules: (use vi, nano, or any text editor)
+Edit/create `udev` rules (use vi, nano, or any text editor).  *Note: If you already have a `45-stdfu-permissions.rules` file, edit that one instead
 ```
 sudo nano /etc/udev/rules.d/50-myusb.rules
 ```
+
 Copy/paste this content and save it:  (See STM list here: https://devicehunt.com/view/type/usb/vendor/0483)
 ```
 # ALL STMicroelectronics devices & DFU
