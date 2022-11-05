@@ -10,7 +10,7 @@ Delete yarn cache
 * `yarn cache clean`
 
 Delete and reinstall node_modules
-* `rm -r nodemodules ; yarn install`
+* `rm -r node_modules ; yarn install`
 
 Delete personal EmuConfigurator settings
  * `rm -r ~/.config/emuflight-configurator/`
