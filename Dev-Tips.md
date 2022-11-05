@@ -4,7 +4,7 @@
 
 Run debug mode
 * `yarn gulp clean-debug ; yarn gulp debug ;`
-* right-click the UI and select "Inspect" (Ctrl-Shift-I)
+* right-click the UI and select "Inspect" (Also Ctrl-Shift-I  or F12) 
 
 Delete yarn cache
 * `yarn cache clean`
