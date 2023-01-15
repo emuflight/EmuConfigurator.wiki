@@ -1,7 +1,7 @@
 ## Linux Serial/USB device access
 ### Debian/Ubuntu:
 
-Edit/create `udev` rules (use vi, nano, or any text editor).  *Note: If you already have a `45-stdfu-permissions.rules` file, edit that one instead
+Edit/create `udev` rules (use vi, nano, or any text editor).  *Note: If you already have a `45-stdfu-permissions.rules` file, edit that one instead --filename makes little difference if any.
 ```
 sudo nano /etc/udev/rules.d/50-myusb.rules
 ```
