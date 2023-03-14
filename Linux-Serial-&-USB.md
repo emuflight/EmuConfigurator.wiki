@@ -1,7 +1,7 @@
 ## Linux Serial/USB device access
 ### Debian/Ubuntu:
 
-Edit/create `udev` rules (use vi, nano, or any text editor).
+Edit/create `udev` rules (use vi, nano, or any text editor).  * Note: The filename/order can be different as per personal preferences.  `45-stdfu-permissions.rules` is typical of most Cleanflight/Betaflight installations.
 ```
 sudo nano /etc/udev/rules.d/45-stdfu-permissions.rules
 ```
